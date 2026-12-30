@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">אבידות ומציאות</string>
+    <string name="list_empty">אין עדיין פריטים</string>
+    <string name="item_id">מזהה %1$s</string>
+    <string name="item_returned">הוחזר</string>
 </resources>
