@@ -4,6 +4,7 @@ Android app for Mobile Application Development (681180), Colman College. A3 and 
 
 Spec: @SPEC.md
 The assignment brief is `docs/a2-llms.txt`. If it disagrees with the spec or with this file, the brief wins: tell us.
+What is done, what is next and who does it: `docs/tasks.md`. Read it when a session starts, and tick a task in the pull request that finishes it.
 
 ## Commands
 - Tests: `./gradlew test`
