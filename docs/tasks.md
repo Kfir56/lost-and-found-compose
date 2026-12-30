@@ -12,7 +12,7 @@ Don't start a task that belongs to the other partner without asking them.
 
 ## Tasks
 - [x] **Project setup** (Kfir). Branch `feature/project-setup`.
-- [ ] **Items list** (Kfir): 1.1, 1.2, `Item`, `ItemStore`, sample items, the empty list. Branch `feature/items-list`. Needs: project setup.
+- [x] **Items list** (Kfir): 1.1, 1.2, `Item`, `ItemStore`, sample items, the empty list. Branch `feature/items-list`. Needs: project setup.
 - [ ] **Item details** (Kfir): 3.1, and 1.3 so a row opens it. Branch `feature/item-details`. Needs: items list.
 - [ ] **New item** (Yuval): 2.1, 2.2, the rules for both forms, and 1.4, an Add button at the bottom of the list. Write the form so that the edit screen can use it too. Branch `feature/new-item`. Needs: items list.
 - [ ] **Edit item** (Yuval): 4.1, 4.2, 4.3, and 3.2, an Edit button in the details. Branch `feature/edit-item`. Needs: item details, new item.

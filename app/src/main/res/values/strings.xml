@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Lost &amp; Found</string>
+    <string name="list_empty">No items yet</string>
+    <string name="item_id">ID %1$s</string>
+    <string name="item_returned">Returned</string>
 </resources>
